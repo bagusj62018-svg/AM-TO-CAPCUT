@@ -4,6 +4,8 @@
     <application
         android:allowBackup="true"
         android:label="AM to CapCut"
+        android:icon="@drawable/logo"
+
         android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar">
 
         <activity
